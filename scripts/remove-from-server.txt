@@ -1,0 +1,4 @@
+# Dateien, die beim Deploy auf dem Server gelöscht werden (relativ zum Zielordner).
+# Nötig, weil der Upload nichts löscht, was im Repository entfernt wurde.
+# Einträge können nach einem erfolgreichen Deploy wieder entfernt werden.
+test.php
